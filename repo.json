@@ -1,0 +1,30 @@
+{
+  "repo": "MSI-CR-CX-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "MSI CR CX",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI CR CX (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "msi",
+    "cr",
+    "cx"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/MSI/CR & CX/CR42 2M_GE40 2OC_2PC MS-1492",
+      "slug": "msi-cr42-2m-ge40-2oc-2pc-ms-1492-efi",
+      "title_en": "MSI CR42 2M GE40 2OC 2PC MS-1492",
+      "folder": "MSI-CR42-2M-GE40-2OC-2PC-MS-1492",
+      "version": "1.0.8"
+    }
+  ]
+}
