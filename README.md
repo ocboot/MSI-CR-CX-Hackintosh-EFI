@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **MSI CR42 2M GE40 2OC 2PC MS-1492** — [EFI Download](https://github.com/ocboot/MSI-CR-CX-Hackintosh-EFI/releases/download/latest/MSI-CR42-2M-GE40-2OC-2PC-MS-1492-EFI.7z) · [Details](https://ocboot.com/msi-cr42-2m-ge40-2oc-2pc-ms-1492-efi/)
+- **MSI CR42 2M GE40 2OC 2PC MS-1492** — [EFI Download](https://github.com/ocboot/MSI-CR-CX-Hackintosh-EFI/releases/download/latest/MSI-CR42-2M-GE40-2OC-2PC-MS-1492-EFI.7z) · [Details](https://ocboot.com/msi-cr42-2m-ge40-2oc-2pc-ms-1492-hackintosh-efi/)
 
 ## Installation Guide
 
